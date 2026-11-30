@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Classificador de IMC</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+</head>
+
+<body class="bg-light">
+
+    <div class="container py-5">
+
+        <div class="row justify-content-center">
+
+            <div class="col-md-7 col-lg-6">
+
+                <!-- Cabeçalho -->
+                <div class="text-center mb-4">
+
+                    <h1 class="fw-bold text-primary">
+                        Classificador de IMC
+                    </h1>
+
+                    <p class="text-secondary">
+                        Informe seus dados para calcular o Índice de Massa Corporal.
+                    </p>
+
+                </div>
+
+                <!-- Card principal -->
+                <div class="card shadow border-0">
+
+                    <div class="card-body p-4">
+
+                        <h5 class="card-title mb-4">
+                            Dados pessoais
+                        </h5>
+
+                        <!-- Nome -->
+                        <div class="mb-3">
+
+                            <label for="nome" class="form-label">
+                                Nome completo
+                            </label>
+
+                            <input type="text"
+                                   class="form-control"
+                                   id="nome"
+                                   placeholder="Digite seu nome">
+
+                        </div>
+
+                        <!-- Peso -->
+                        <div class="mb-3">
+
+                            <label for="peso" class="form-label">
+                                Peso (kg)
+                            </label>
+
+                            <input type="number"
+                                   class="form-control"
+                                   id="peso"
+                                   placeholder="Ex: 85"
+                                   step="0.1">
+
+                        </div>
+
+                        <!-- Altura -->
+                        <div class="mb-4">
+
+                            <label for="altura" class="form-label">
+                                Altura (metros)
+                            </label>
+
+                            <input type="number"
+                                   class="form-control"
+                                   id="altura"
+                                   placeholder="Ex: 1.75"
+                                   step="0.01">
+
+                        </div>
+
+                        <!-- Botão -->
+                        <div class="d-grid">
+
+                            <button class="btn btn-primary btn-lg"
+                                    type="button"
+                                    onclick="calcularIMC()">
+
+                                Calcular IMC
+
+                            </button>
+
+                        </div>
+
+                        <!-- Área de resultado -->
+                        <div id="resultado" class="mt-4">
+
+                            <!-- O resultado será apresentado aqui -->
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Tabela de classificação -->
+                <div class="card shadow-sm border-0 mt-4">
+
+                    <div class="card-body p-4">
+
+                        <h5 class="mb-3">
+                            Tabela de classificação
+                        </h5>
+
+                        <table class="table table-striped table-hover">
+
+                            <thead class="table-primary">
+
+                                <tr>
+                                    <th>IMC</th>
+                                    <th>Classificação</th>
+                                </tr>
+
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>Menor que 18,5</td>
+                                    <td>Abaixo do peso</td>
+                                </tr>
+
+                                <tr>
+                                    <td>18,5 até 24,9</td>
+                                    <td>Peso normal</td>
+                                </tr>
+
+                                <tr>
+                                    <td>25 até 29,9</td>
+                                    <td>Sobrepeso</td>
+                                </tr>
+
+                                <tr>
+                                    <td>30 até 34,9</td>
+                                    <td>Obesidade grau I</td>
+                                </tr>
+
+                                <tr>
+                                    <td>35 até 39,9</td>
+                                    <td>Obesidade grau II</td>
+                                </tr>
+
+                                <tr>
+                                    <td>40 ou superior</td>
+                                    <td>Obesidade grau III</td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+                <p class="text-center text-secondary mt-4 small">
+                    Atividade educacional - Desenvolvimento Web com JavaScript
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript dos alunos -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
