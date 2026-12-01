@@ -6,7 +6,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Biblioteca Virtual | Acervo</title>
   <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
 </head>
 
 <body>
@@ -14,8 +13,10 @@
     <div class="container header-inner">
       <h1 class="brand">Biblioteca<span>.</span></h1>
       <nav id="nav" aria-label="Menu principal">
-        <a href="index.html">Início</a><a href="acervo.html" class="active">Acervo</a><a href="sobre.html">Sobre</a><a
-          href="contato.html">Contato</a>
+        <a href="index.html">Início</a>
+        <a href="acervo.html" class="active">Acervo</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html">Contato</a>
       </nav>
     </div>
   </header>
@@ -30,57 +31,58 @@
 
     <section class="section">
       <div class="container">
-        <div class="toolbar">
-          <input id="bookSearch" type="search" placeholder="Pesquisar por título ou autor..."
-            aria-label="Pesquisar livros">
-          <select id="categoryFilter" aria-label="Filtrar por categoria">
-            <option value="">Todas as categorias</option>
-            <option>Ficção</option>
-            <option>História</option>
-            <option>Tecnologia</option>
-            <option>Romance</option>
-            <option>Fantasia</option>
-            <option>Educação</option>
-          </select>
-        </div>
         <div class="cards" id="bookList">
-          <article class="card book-item" data-title="o jardim das ideias" data-author="ana martins"
-            data-category="Literatura">
-            <div class="book-cover cover-1">O jardim das ideias</div>
+          <article class="card">
+            <img src="img/senhor.jpg" class="livros">
+            <h3>O Senhor dos Anéis</h3>
+            <p>Autor(a): J. R. R. Tolkien</p>
+          </article>
+          <article class="card">
+            <img src="img/anne.jpg" class="livros">
+            <h3>O diario De Anne Frank</h3>
+            <p>Autor(a): Anne Frank</p>
+          </article>
+          <article class="card">
+            <img src="img/harry.jpg" class="livros">
+            <h3>Harry Potter e a Pedra Filosofal</h3>
+            <p>Autor(a): J. K. Rowling</p>
+          </article>
+          <article class="card">
+            <img src="img/pequeno_principe.jpg" class="livros">
+            <h3>O Pequeno Príncipe</h3>
+            <p>Autor(a): Antoine de Saint-Exupéry</p>
+          </article>
 
+          <article class="card">
+            <img src="img/dom_casmurro.jpg" class="livros">
+            <h3>Dom Casmurro</h3>
+            <p>Autor(a): Machado de Assis</p>
           </article>
-          <article class="card book-item" data-title="caminhos do tempo" data-author="lucas ferreira"
-            data-category="História">
-            <div class="book-cover cover-2">Caminhos do tempo</div>
-            <h3>Caminhos do Tempo</h3>
-            <p>Autor(a): Lucas Ferreira</p><span class="tag">História</span>
+
+          <article class="card">
+            <img src="img/jogos_vorazes.jpg" class="livros">
+            <h3>Jogos Vorazes</h3>
+            <p>Autor(a): Suzanne Collins</p>
           </article>
-          <article class="card book-item" data-title="além das estrelas" data-author="marina costa"
-            data-category="Ficção">
-            <div class="book-cover cover-3">Além das estrelas</div>
-            <h3>Além das Estrelas</h3>
-            <p>Autor(a): Marina Costa</p><span class="tag">Ficção</span>
+
+          <article class="card">
+            <img src="img/diario_banana.jpg" class="livros">
+            <h3>Diário de um Banana</h3>
+            <p>Autor(a): Jeff Kinney</p>
           </article>
-          <article class="card book-item" data-title="tecnologia no cotidiano" data-author="rafael lima"
-            data-category="Tecnologia">
-            <div class="book-cover cover-4">Tecnologia no cotidiano</div>
-            <h3>Tecnologia no Cotidiano</h3>
-            <p>Autor(a): Rafael Lima</p><span class="tag">Tecnologia</span>
+
+          <article class="card">
+            <img src="img/cronicas_narnia.webp" class="livros">
+            <h3>As Crônicas de Nárnia</h3>
+            <p>Autor(a): C. S. Lewis</p>
           </article>
-          <article class="card book-item" data-title="cartas de outono" data-author="julia rocha"
-            data-category="Romance">
-            <div class="book-cover cover-5">Cartas de outono</div>
-            <h3>Cartas de Outono</h3>
-            <p>Autor(a): Júlia Rocha</p><span class="tag">Romance</span>
-          </article>
-          <article class="card book-item" data-title="o reino escondido" data-author="pedro alves"
-            data-category="Fantasia">
-            <div class="book-cover cover-6">O reino escondido</div>
-            <h3>O Reino Escondido</h3>
-            <p>Autor(a): Pedro Alves</p><span class="tag">Fantasia</span>
+
+          <article class="card">
+            <img src="img/culpa_estrelas.jpg" class="livros">
+            <h3>A Culpa é das Estrelas</h3>
+            <p>Autor(a): John Green</p>
           </article>
         </div>
-        <p id="noBooks" class="empty-message" hidden>Nenhum livro encontrado. Tente outra pesquisa ou categoria.</p>
       </div>
     </section>
   </main>
